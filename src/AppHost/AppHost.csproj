@@ -1,0 +1,20 @@
+<Project Sdk="Aspire.AppHost.Sdk/17.0.2">
+
+  <ItemGroup>
+    <ProjectReference Include="..\EdgeBroker.Host\EdgeBroker.Host.csproj" />
+    <ProjectReference Include="..\TelemetryProcessor.Worker\TelemetryProcessor.Worker.csproj" />
+    <ProjectReference Include="..\ChaosSimulator.Worker\ChaosSimulator.Worker.csproj" />
+    <ProjectReference Include="..\QuarantineInspector.Api\QuarantineInspector.Api.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AspireUseCliBundle>true</AspireUseCliBundle>
+    <UserSecretsId>db4c4814-73f7-47c9-bf8a-0cfa81d10227</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.Dotnet" />
+  </ItemGroup>
+
+</Project>

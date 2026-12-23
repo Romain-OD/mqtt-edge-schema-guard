@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AppHost/AppHost.csproj" />
+    <Project Path="src/ChaosSimulator.Worker/ChaosSimulator.Worker.csproj" />
+    <Project Path="src/Contracts/Contracts.csproj" />
+    <Project Path="src/EdgeBroker.Host/EdgeBroker.Host.csproj" />
+    <Project Path="src/QuarantineInspector.Api/QuarantineInspector.Api.csproj" />
+    <Project Path="src/ServiceDefaults/ServiceDefaults.csproj" />
+    <Project Path="src/TelemetryProcessor.Worker/TelemetryProcessor.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/IntegrationTests/IntegrationTests.csproj" />
+  </Folder>
+</Solution>
