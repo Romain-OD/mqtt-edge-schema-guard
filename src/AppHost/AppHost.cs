@@ -1,15 +1,21 @@
+using System.Globalization;
+using Microsoft.Extensions.Configuration;
+
 var builder = DistributedApplication.CreateBuilder(args);
 
 // Fixed MQTT port so you can point MQTTX / mosquitto_sub at localhost:1883 while the demo runs.
+// Override with MqttPort=NNNN (integration tests pick a free port so they don't collide with the demo).
+var mqttPort = builder.Configuration.GetValue("MqttPort", 1883);
+
 var broker = builder.AddDotnetProject("edge-broker", "../EdgeBroker.Host/EdgeBroker.Host.csproj")
     .WithEndpoint("mqtt", endpoint =>
     {
         endpoint.UriScheme = "tcp";
-        endpoint.Port = 1883;
-        endpoint.TargetPort = 1883;
+        endpoint.Port = mqttPort;
+        endpoint.TargetPort = mqttPort;
         endpoint.IsProxied = false;
     })
-    .WithEnvironment("Mqtt__Port", "1883")
+    .WithEnvironment("Mqtt__Port", mqttPort.ToString(CultureInfo.InvariantCulture))
     .WithHttpHealthCheck("/health");
 
 var mqtt = broker.GetEndpoint("mqtt");
