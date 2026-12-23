@@ -5,7 +5,12 @@
     <ProjectReference Include="..\Contracts\Contracts.csproj" />
   </ItemGroup>
 
-  <PropertyGroup>
-  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MessageValidation" />
+    <PackageReference Include="MessageValidation.MqttNet" />
+    <PackageReference Include="MessageValidation.FluentValidation" />
+    <PackageReference Include="FluentValidation" />
+    <PackageReference Include="MQTTnet" />
+  </ItemGroup>
 
 </Project>

@@ -6,6 +6,12 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.Extensions.Hosting" />
+    <PackageReference Include="MessageValidation" />
+    <PackageReference Include="MessageValidation.MqttNet" />
+    <PackageReference Include="MessageValidation.FluentValidation" />
+    <PackageReference Include="FluentValidation" />
+    <PackageReference Include="MQTTnet" />
+    <PackageReference Include="Microsoft.Data.Sqlite" />
   </ItemGroup>
 
   <ItemGroup>
